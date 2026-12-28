@@ -1,5 +1,5 @@
 plugins {
-    id("org.springframework.boot") version "4.1.0" apply false
+    id("org.springframework.boot") version "4.2.0" apply false
     id("io.spring.dependency-management") version "1.1.7"
     id("net.thebugmc.gradle.sonatype-central-portal-publisher") version "1.2.4"
 }
@@ -21,7 +21,7 @@ dependencies {
     compileOnly("org.springframework.boot:spring-boot-starter")
     compileOnly("org.springframework.boot:spring-boot-starter-webflux")
 
-    api(platform("io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom:2.28.0"))
+    api(platform("io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom:2.34.0"))
     api("io.opentelemetry.instrumentation:opentelemetry-spring-boot-starter")
     api("io.opentelemetry:opentelemetry-extension-trace-propagators")
     api("org.jetbrains.kotlinx:kotlinx-coroutines-core")
