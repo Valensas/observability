@@ -15,9 +15,9 @@ gradlePlugin {
 }
 
 dependencies {
-    compileOnly("org.springframework.boot:spring-boot-gradle-plugin:4.1.0")
+    compileOnly("org.springframework.boot:spring-boot-gradle-plugin:4.2.0")
     implementation("com.gorylenko.gradle-git-properties:gradle-git-properties:2.5.7")
-    testImplementation("org.springframework.boot:spring-boot-gradle-plugin:4.1.0")
+    testImplementation("org.springframework.boot:spring-boot-gradle-plugin:4.2.0")
 }
 
 signing {
